@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "url-shortening-service"
+version = "1.0.0"
+description = "A URL shortening API that converts long URLs into short links and tracks the number of visits to each link."
+requires-python = ">=3.10"
+dependencies = [
+    "Flask>=3.1",
+]
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Maxim"}]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.urls]
+Repository = "https://github.com/maxim092091-eng/url-shortening-service"
