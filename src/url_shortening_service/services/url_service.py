@@ -102,5 +102,8 @@ def is_valid_url(url: str) -> None:
     if not url:
         raise ValueError("URL is required.")
 
+    if len(url) > 2048:
+        raise ValueError("URL is too long.")
+
     if not re.fullmatch(r"https://\S+", url):
         raise ValueError("Enter a valid URL starting with https://.")

@@ -109,6 +109,7 @@ def test_get_url(app, add_urls):
         (123),
         (""),
         ("http://"),
+        ("2" * 2049),
     ],
 )
 def test_is_valid_url_raises_for_invalid_input(url):
